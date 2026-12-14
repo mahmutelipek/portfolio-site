@@ -242,7 +242,7 @@ export function Home() {
             <p className="role">Sr. Product Designer</p>
 
             <p>
-              I'm a <strong>product designer</strong> with 5 years of experience taking web and mobile products from
+              I'm a <strong>product designer</strong> who takes web and mobile products from
               idea to production. I work hands-on across product thinking, <strong>UX/UI</strong>,{' '}
               <strong>design systems</strong>, prototyping, and implementation, and I use <strong>AI-based</strong>{' '}
               workflows to move from concept to working product. I'm most comfortable when the problem isn't fully
