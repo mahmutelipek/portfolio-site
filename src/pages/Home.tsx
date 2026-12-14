@@ -238,7 +238,7 @@ export function Home() {
           `}</style>
           <div className="intro" style={{ padding: 'var(--pad)' }}>
             <h1>Mahmut Elipek</h1>
-            <p className="role">Product Designer &amp; Design Engineer</p>
+            <p className="role">Sr. Product Designer &amp; Design Engineer</p>
 
             <p>
               I'm a <strong>product designer</strong> and <strong>design engineer</strong> with 5 years of experience
@@ -248,8 +248,8 @@ export function Home() {
             </p>
             <p>
               I've built products from zero to one, worked as a sole designer, and led design teams and client
-              projects. Currently, I design product and UI for{' '}
-              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} /> and independently build{' '}
+              projects. Currently, I'm a <strong>Sr. Product Designer</strong> at <strong>The Land of Legends</strong>, continue
+              designing product and UI for <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, and independently build{' '}
               <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, a live subscription product I design and
               develop with AI-assisted workflows. I'm also working on <strong>three games</strong>, coming soon to <strong>Steam</strong>.
             </p>
