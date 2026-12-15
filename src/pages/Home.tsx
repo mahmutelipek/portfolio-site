@@ -252,8 +252,9 @@ export function Home() {
               <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, which is live on the App Store.
             </p>
             <p>
-              Before that I worked on a banking app for freelancers, expense dashboards, and a lot of agency projects. I
-              design in Figma, Framer and Spline, and I use AI to code the things I want to ship myself.
+              Before that I worked on a banking app for freelancers, expense dashboards, and a lot of agency projects.
+              I'm a <strong>Spline Expert</strong>, so I bring <strong>3D</strong> and motion into products when it
+              makes them better. I design in Figma and Framer, and I use AI to code the things I want to ship myself.
             </p>
             <p>
               You can find me on{' '}
