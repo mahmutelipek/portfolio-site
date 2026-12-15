@@ -242,23 +242,23 @@ export function Home() {
             <p className="role">Sr. Product Designer</p>
 
             <p>
-              I'm the designer who takes a product from a blank screen to the App Store. <strong>Product strategy, UX,
-              UI, design systems, 3D, motion</strong>, and the code to ship it, in one person.
+              I design the whole product, then I help build it. I don't stop at the handoff: strategy, UX, UI,
+              design systems, <strong>3D and motion</strong>, and the code that gets it onto a real phone all come from
+              the same person. That's why my products ship.
             </p>
             <p>
-              Today I own <strong>end-to-end product design</strong> at{' '}
-              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, keep shaping{' '}
-              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, and run{' '}
-              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, an AI furniture app I designed, built, and
-              launched on the App Store on my own: describe a cabinet in a chat, get files a CNC machine can cut.
+              Right now I own <strong>end-to-end product design</strong> at{' '}
+              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, and I keep shaping{' '}
+              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />. On my own, I built{' '}
+              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />: you describe a cabinet in a chat, and it hands you
+              files a CNC machine can cut. I designed it, built it, and launched it on the App Store, all by myself.
             </p>
             <p>
-              I've shipped banking and expense products, retail and telecom apps, theme park experiences, and
-              YC-backed startups. I'm a <strong>Spline Expert</strong>, so your product gets 3D and motion that earn
-              their place. I build design systems that scale, prototype in code with AI, and work as a sole designer or
-              lead a team.
+              Before that: banking apps, expense dashboards, retail and telecom products, and startups backed by Y
+              Combinator. I'm a <strong>Spline Expert</strong>, so when a product needs 3D or motion, it's part of the
+              design from day one. I'm just as happy being the only designer in the room as leading a team.
             </p>
-            <p>One designer for the whole product. Let's build yours.</p>
+            <p>Got a product that needs an owner? Say hi.</p>
             <p>
               You can find me on{' '}
               {LINKS.map(({ label, href, Icon, color }, i) => (
