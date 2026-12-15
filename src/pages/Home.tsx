@@ -242,22 +242,23 @@ export function Home() {
             <p className="role">Sr. Product Designer</p>
 
             <p>
-              I design products, then I ship them. <strong>Web, mobile, 3D, motion</strong>, and the code behind them,
-              from one designer based in Istanbul.
+              I'm the designer who takes a product from a blank screen to the App Store. <strong>Product strategy, UX,
+              UI, design systems, 3D, motion</strong>, and the code to ship it, in one person.
             </p>
             <p>
               Today I own <strong>end-to-end product design</strong> at{' '}
-              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, keep designing for{' '}
+              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, keep shaping{' '}
               <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, and run{' '}
-              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, a product I designed, built, and launched on the
-              App Store on my own.
+              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, an AI furniture app I designed, built, and
+              launched on the App Store on my own: describe a cabinet in a chat, get files a CNC machine can cut.
             </p>
             <p>
-              I'm a <strong>Spline Expert</strong>, so 3D and motion are part of the product from day one, not an
-              afterthought. I've designed banking flows, expense dashboards, and work for startups and big brands, and I
-              know what it takes to get from a first sketch to something people pay for.
+              I've shipped banking and expense products, retail and telecom apps, theme park experiences, and
+              YC-backed startups. I'm a <strong>Spline Expert</strong>, so your product gets 3D and motion that earn
+              their place. I build design systems that scale, prototype in code with AI, and work as a sole designer or
+              lead a team.
             </p>
-            <p>If you need a designer who can own the whole product, let's talk.</p>
+            <p>One designer for the whole product. Let's build yours.</p>
             <p>
               You can find me on{' '}
               {LINKS.map(({ label, href, Icon, color }, i) => (
