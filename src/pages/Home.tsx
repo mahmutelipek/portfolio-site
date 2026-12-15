@@ -248,9 +248,8 @@ export function Home() {
             <p>
               Right now I'm responsible for <strong>end-to-end product design</strong> at{' '}
               <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, and I keep working on{' '}
-              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, a sales room platform. On my own, I build{' '}
-              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, an iOS app where you describe a piece of
-              furniture in a chat and get DXF files a CNC shop can cut. It's live on the App Store.
+              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />. On my own, I build{' '}
+              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, which is live on the App Store.
             </p>
             <p>
               Before that I worked on a banking app for freelancers, expense dashboards, and a lot of agency projects. I
