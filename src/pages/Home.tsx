@@ -242,19 +242,18 @@ export function Home() {
             <p className="role">Sr. Product Designer</p>
 
             <p>
-              I'm a <strong>product designer</strong> who takes web and mobile products from
-              idea to production. I work hands-on across product thinking, <strong>UX/UI</strong>,{' '}
-              <strong>design systems</strong>, prototyping, and implementation, and I use <strong>AI-based</strong>{' '}
-              workflows to move from concept to working product. I'm most comfortable when the problem isn't fully
-              defined yet.
+              I'm a <strong>product designer</strong> who takes web and mobile products from idea to production. I work
+              hands-on across product thinking, <strong>UX/UI</strong>, <strong>design systems</strong>, prototyping, and
+              implementation, and I design with <strong>AI-based</strong> workflows. I'm most comfortable when the
+              problem isn't fully defined yet.
             </p>
             <p>
               I've built products from zero to one, worked as a sole designer, and led design teams and client
-              projects. Today, I'm a <strong>Sr. Product Designer</strong> at{' '}
-              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, keep designing product and UI
-              for <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, and independently build{' '}
-              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, a live subscription product I design and develop
-              with AI-assisted workflows.
+              projects. Currently, I design product and UI for{' '}
+              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} /> and{' '}
+              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, and independently build{' '}
+              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, a live subscription product I design and
+              develop with AI-assisted workflows.
             </p>
             <p>My focus is simple: understand the problem, find the right solution, and get it shipped.</p>
             <p>
