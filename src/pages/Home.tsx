@@ -244,7 +244,7 @@ export function Home() {
             <p>
               I design the whole product, then I help build it. I don't stop at the handoff. Strategy, UX, UI,
               design systems, <strong>3D and motion</strong>, and the code that gets it onto a real phone all come from
-              the same person. That's why my products ship.
+              the same person.
             </p>
             <p>
               Right now I own <strong>end-to-end product design</strong> at{' '}
@@ -258,7 +258,6 @@ export function Home() {
               Combinator. I'm a <strong>Spline Expert</strong>, so when a product needs 3D or motion, it's part of the
               design from day one. I'm just as happy being the only designer in the room as leading a team.
             </p>
-            <p>Got a product that needs an owner? Say hi.</p>
             <p>
               You can find me on{' '}
               {LINKS.map(({ label, href, Icon, color }, i) => (
