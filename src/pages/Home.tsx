@@ -242,20 +242,22 @@ export function Home() {
             <p className="role">Sr. Product Designer</p>
 
             <p>
-              I'm a <strong>product designer</strong> based in Istanbul. I mostly work on web and mobile products, and I
-              like building what I design.
+              I design products, then I ship them. <strong>Web, mobile, 3D, motion</strong>, and the code behind them,
+              from one designer based in Istanbul.
             </p>
             <p>
-              Right now I'm responsible for <strong>end-to-end product design</strong> at{' '}
-              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, and I keep working on{' '}
-              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />. On my own, I build{' '}
-              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, which is live on the App Store.
+              Today I own <strong>end-to-end product design</strong> at{' '}
+              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, keep designing for{' '}
+              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, and run{' '}
+              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, a product I designed, built, and launched on the
+              App Store on my own.
             </p>
             <p>
-              Before that I worked on a banking app for freelancers, expense dashboards, and a lot of agency projects.
-              I'm a <strong>Spline Expert</strong>, so I bring <strong>3D</strong> and motion into products when it
-              makes them better. I design in Figma and Framer, and I use AI to code the things I want to ship myself.
+              I'm a <strong>Spline Expert</strong>, so 3D and motion are part of the product from day one, not an
+              afterthought. I've designed banking flows, expense dashboards, and work for startups and big brands, and I
+              know what it takes to get from a first sketch to something people pay for.
             </p>
+            <p>If you need a designer who can own the whole product, let's talk.</p>
             <p>
               You can find me on{' '}
               {LINKS.map(({ label, href, Icon, color }, i) => (
