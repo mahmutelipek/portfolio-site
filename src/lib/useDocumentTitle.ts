@@ -4,7 +4,7 @@ export const SITE_NAME = 'Mahmut Elipek';
 export const SITE_URL = 'https://www.mahmutelipek.com';
 export const HOME_TITLE = `${SITE_NAME} | Sr. Product Designer`;
 export const HOME_DESCRIPTION =
-  'Senior product designer who takes web and mobile products from idea to production.';
+  'Sr. Product Designer based in Istanbul. I design web and mobile products and build my own, like Skaplo.';
 
 export interface PageMeta {
   title?: string;

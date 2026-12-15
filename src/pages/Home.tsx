@@ -242,20 +242,20 @@ export function Home() {
             <p className="role">Sr. Product Designer</p>
 
             <p>
-              I'm a <strong>product designer</strong> who takes web and mobile products from idea to production. I work
-              hands-on across product thinking, <strong>UX/UI</strong>, <strong>design systems</strong>, prototyping, and
-              implementation, and I design with <strong>AI-based</strong> workflows. I'm most comfortable when the
-              problem isn't fully defined yet.
+              I'm a <strong>product designer</strong> based in Istanbul. I mostly work on web and mobile products, and I
+              like building what I design.
             </p>
             <p>
-              I've built products from zero to one, worked as a sole designer, and led design teams and client
-              projects. Currently, I design product and UI for{' '}
-              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} /> and{' '}
-              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, and independently build{' '}
-              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, a live subscription product I design and
-              develop with AI-assisted workflows.
+              Right now I'm responsible for <strong>end-to-end product design</strong> at{' '}
+              <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, and I keep working on{' '}
+              <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />, a sales room platform. On my own, I build{' '}
+              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />, an iOS app where you describe a piece of
+              furniture in a chat and get DXF files a CNC shop can cut. It's live on the App Store.
             </p>
-            <p>My focus is simple: understand the problem, find the right solution, and get it shipped.</p>
+            <p>
+              Before that I worked on a banking app for freelancers, expense dashboards, and a lot of agency projects. I
+              design in Figma, Framer and Spline, and I use AI to code the things I want to ship myself.
+            </p>
             <p>
               You can find me on{' '}
               {LINKS.map(({ label, href, Icon, color }, i) => (
