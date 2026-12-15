@@ -242,7 +242,7 @@ export function Home() {
             <p className="role">Sr. Product Designer</p>
 
             <p>
-              I design the whole product, then I help build it. I don't stop at the handoff: strategy, UX, UI,
+              I design the whole product, then I help build it. I don't stop at the handoff. Strategy, UX, UI,
               design systems, <strong>3D and motion</strong>, and the code that gets it onto a real phone all come from
               the same person. That's why my products ship.
             </p>
@@ -250,11 +250,11 @@ export function Home() {
               Right now I own <strong>end-to-end product design</strong> at{' '}
               <ProductName name="The Land of Legends" url={PRODUCT_URLS.landOfLegends} />, and I keep shaping{' '}
               <ProductName name="Flowla" url={PRODUCT_URLS.flowla} />. On my own, I built{' '}
-              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />: you describe a cabinet in a chat, and it hands you
+              <ProductName name="Skaplo" url={PRODUCT_URLS.skaplo} />. You describe a cabinet in a chat, and it hands you
               files a CNC machine can cut. I designed it, built it, and launched it on the App Store, all by myself.
             </p>
             <p>
-              Before that: banking apps, expense dashboards, retail and telecom products, and startups backed by Y
+              Before that, I worked on banking apps, expense dashboards, retail and telecom products, and startups backed by Y
               Combinator. I'm a <strong>Spline Expert</strong>, so when a product needs 3D or motion, it's part of the
               design from day one. I'm just as happy being the only designer in the room as leading a team.
             </p>
